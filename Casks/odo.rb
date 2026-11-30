@@ -1,8 +1,8 @@
 cask "odo" do
-  version "0.1.0"
-  sha256 "473c36732c807b367f2c887041ece756e15aa311e71d7e5c288c91d31992ff78"
+  version "0.1.1"
+  sha256 "02b3502ff55ae642a14e8e963455b8f8145b14d5e7626ade0ad43350a469742d"
 
-  url "https://github.com/kuehlpaul/AI-Dashboard/releases/download/v#{version}/Odo-#{version}.zip"
+  url "https://github.com/kuehlpaul/AI-Dashboard/releases/download/v#{version}/Odo-#{version}.dmg"
   name "Odo"
   desc "Menu bar app that summarises your Claude Code usage"
   homepage "https://github.com/kuehlpaul/AI-Dashboard"

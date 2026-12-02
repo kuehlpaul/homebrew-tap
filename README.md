@@ -1,6 +1,6 @@
 # kuehlpaul/tap
 
-Homebrew tap for [Odo](https://github.com/kuehlpaul/AI-Dashboard), a macOS menu bar app that summarises your Claude Code usage.
+Homebrew tap for [Odo](https://github.com/kuehlpaul/odo), a macOS menu bar app that summarises your Claude Code usage.
 
 ```sh
 brew install --cask kuehlpaul/tap/odo

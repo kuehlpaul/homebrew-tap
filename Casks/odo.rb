@@ -1,11 +1,11 @@
 cask "odo" do
-  version "0.1.1"
-  sha256 "02b3502ff55ae642a14e8e963455b8f8145b14d5e7626ade0ad43350a469742d"
+  version "0.1.2"
+  sha256 "1f694af8f4becb2f57a69cd67348528c597c04dc59f67a4eab0377ba2b50d464"
 
-  url "https://github.com/kuehlpaul/AI-Dashboard/releases/download/v#{version}/Odo-#{version}.dmg"
+  url "https://github.com/kuehlpaul/odo/releases/download/v#{version}/Odo-#{version}.dmg"
   name "Odo"
   desc "Menu bar app that summarises your Claude Code usage"
-  homepage "https://github.com/kuehlpaul/AI-Dashboard"
+  homepage "https://github.com/kuehlpaul/odo"
 
   livecheck do
     url :url
@@ -24,13 +24,9 @@ cask "odo" do
   ]
 
   caveats <<~EOS
-    Odo is not signed with an Apple developer certificate. The first time you open it,
-    macOS blocks it: click "Done", then open System Settings → Privacy & Security and
-    click "Open Anyway" next to "Odo was blocked". This is needed only once.
-
     For the 5-hour window and the weekly limit, set up the status line bridge:
-      curl -fsSL https://raw.githubusercontent.com/kuehlpaul/AI-Dashboard/main/scripts/odo-statusline.sh -o ~/.claude/odo-statusline.sh
+      curl -fsSL https://raw.githubusercontent.com/kuehlpaul/odo/main/scripts/odo-statusline.sh -o ~/.claude/odo-statusline.sh
     and add it to ~/.claude/settings.json as described in
-      https://github.com/kuehlpaul/AI-Dashboard#where-the-numbers-come-from
+      https://github.com/kuehlpaul/odo#where-the-numbers-come-from
   EOS
 end
